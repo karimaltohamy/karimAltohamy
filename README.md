@@ -7,12 +7,7 @@
   🇪🇬 Based in Egypt
 </p>
 
-<img
-  align="right"
-  width="380"
-  alt="coding"
-  src="https://github.com/karimaltohamy/Ashutosh_PMishra/assets/97757698/cc178b9a-2299-4fca-8ab3-5bee1bd83261"
-/>
+<img align="right" src="https://camo.githubusercontent.com/4a2458affa2ef4272b8ffd677cd99aa1f4e02750cf1d6ada6f1736cd7b25966a/68747470733a2f2f632e74656e6f722e636f6d2f5f444f426a6e4773705941414141414d2f636f64652d636f64696e672e676966" data-canonical-src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
 
 ---
 
